@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 540" fill="none">
+<defs>
+  <linearGradient id="sky" x2="0.8" y2="1"><stop stop-color="#183c70"/><stop offset=".6" stop-color="#10294d"/><stop offset="1" stop-color="#0c1b32"/></linearGradient>
+  <linearGradient id="body" x2=".7" y2="1"><stop stop-color="#68adff"/><stop offset=".35" stop-color="#247bff"/><stop offset="1" stop-color="#1248bb"/></linearGradient>
+  <linearGradient id="glass" x2=".7" y2="1"><stop stop-color="#668ec2"/><stop offset=".38" stop-color="#244774"/><stop offset="1" stop-color="#101e38"/></linearGradient>
+  <linearGradient id="card" x2="1" y2="1"><stop stop-color="#59a5ff"/><stop offset=".52" stop-color="#246df4"/><stop offset="1" stop-color="#183cab"/></linearGradient>
+  <linearGradient id="reader" x2=".8" y2="1"><stop stop-color="#425677"/><stop offset=".45" stop-color="#233652"/><stop offset="1" stop-color="#111d32"/></linearGradient>
+  <linearGradient id="skin" x2=".8" y2="1"><stop stop-color="#eab18c"/><stop offset=".5" stop-color="#c98261"/><stop offset="1" stop-color="#92543e"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#3c8dff" stop-opacity=".5"/><stop offset="1" stop-color="#3c8dff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#91b9ff" opacity=".19"/></pattern>
+  <clipPath id="frame"><rect x="3" y="3" width="614" height="534" rx="34"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="620" height="540" fill="url(#sky)"/>
+  <rect width="620" height="540" fill="url(#dots)"/>
+  <ellipse cx="325" cy="240" rx="270" ry="210" fill="url(#glow)"/>
+  <g opacity=".42" fill="#315381" stroke="#5377a6" stroke-width="1">
+    <path d="M0 218v-66l48-19 52 19v66zM14 142v-16l34-19 38 19v16l-38-15z"/>
+    <path d="M42 111V94l6-10 6 10v17zM87 216v-54l62-23 65 23v54z"/>
+    <path d="M489 224v-67l54-22 77 26v70zM529 142v-19l14-11 15 12v20z"/>
+    <path d="M18 161v39m15-45v40m15-45v40m16-34v40m15-34v40m32-27v34m17-41v36m18-43v38m18-31v35m18-28v32m332-40v40m17-46v42m19-46v43m20-34v42m19-33v39"/>
+  </g>
+  <g fill="#17385a" opacity=".9">
+    <path d="M0 231q20-42 34-23 8-33 24-18 20-19 31 9 25-13 38 23zM493 231q10-31 24-27 8-35 25-23 21-21 35 7 27-13 43 29v17z"/>
+  </g>
+  <path d="M0 245 620 218v322H0z" fill="#142741"/>
+  <path d="m0 308 620-66M0 399l620-124M0 511l620-203M117 540l503-206M340 540l280-178" stroke="#365172" stroke-width="2" opacity=".6"/>
+  <path d="m0 349 620-96" stroke="#fbd16a" stroke-width="3" stroke-dasharray="25 17" opacity=".48"/>
+  <ellipse cx="358" cy="337" rx="241" ry="32" fill="#071222" opacity=".65"/>
+  <!-- Campus shuttle -->
+  <g stroke-linejoin="round">
+    <path d="m147 201 274-43 116 35-287 56z" fill="#80b9ff" stroke="#8ec2ff" stroke-width="2"/>
+    <path d="m147 201 103 48-3 95-105-44z" fill="#1754cf" stroke="#387eff" stroke-width="2"/>
+    <path d="m250 249 287-56 9 95q-3 13-17 17l-282 39z" fill="url(#body)" stroke="#438cff" stroke-width="2"/>
+    <path d="m147 207 98 46-2 48-97-40z" fill="url(#glass)" stroke="#11284a" stroke-width="5"/>
+    <path d="m157 218 74 35-1 13-74-33z" fill="#8bb7eb" opacity=".22"/>
+    <path d="m254 253 277-54 5 49-284 53z" fill="url(#glass)" stroke="#152c50" stroke-width="5"/>
+    <g stroke="#1a3357" stroke-width="6"><path d="m305 243 1 48m55-59 2 48m54-59 3 48m54-59 4 48"/></g>
+    <g fill="#a8ceff" opacity=".18"><path d="m261 258 30-6 25 32-31 6zM371 237l28-5 25 30-29 6zM481 216l26-5 23 27-27 5z"/></g>
+    <path d="m144 266 103 44 294-56 2 13-296 57-104-46z" fill="#ffd264"/>
+    <path d="m146 287 100 43 296-52 2 11-297 54-104-43z" fill="#0f3b9a"/>
+    <path d="m150 278 22 9v8l-22-8zM217 307l21 9v8l-21-9z" fill="#fff0b0"/>
+    <path d="m150 300 94 41 3-10-100-43z" fill="#263b5d"/>
+    <g fill="#101b2c" stroke="#304563" stroke-width="4"><ellipse cx="294" cy="325" rx="18" ry="23" transform="rotate(12 294 325)"/><ellipse cx="497" cy="291" rx="18" ry="23" transform="rotate(12 497 291)"/></g>
+    <g fill="#7a91b3" stroke="#435d80" stroke-width="3"><ellipse cx="294" cy="325" rx="8" ry="12" transform="rotate(12 294 325)"/><ellipse cx="497" cy="291" rx="8" ry="12" transform="rotate(12 497 291)"/></g>
+    <path d="m330 303 89-17" stroke="#a9cbff" stroke-width="2" opacity=".65"/>
+    <text x="333" y="310" transform="rotate(-10 333 310)" font-family="Arial,sans-serif" font-weight="bold" font-size="10" letter-spacing="1.5" fill="#e0ecff">CAMPUS SHUTTLE</text>
+  </g>
+  <!-- Reader in foreground -->
+  <path d="m435 433 102-27 29 31-19 83-108 18-25-31z" fill="#0a1425" stroke="#283c59" stroke-width="3"/>
+  <path d="m420 422 107-34q12-3 20 7l28 30q7 9 2 20l-23 61q-3 10-15 13l-102 17q-12 1-18-10l-20-36q-5-9-1-21l12-35q3-9 10-12z" fill="url(#reader)" stroke="#52698a" stroke-width="3"/>
+  <path d="m431 428 95-29q8-2 15 5l22 25q5 6 2 14l-12 32-123 28-17-27 11-40q2-6 7-8z" fill="#172640" stroke="#3d5274" stroke-width="2"/>
+  <path d="m439 434 82-25 23 23-84 25z" fill="#102e55" stroke="#4e88ce" stroke-width="2"/>
+  <path d="m458 436 55-17 10 10-55 17z" fill="#2d6eca" opacity=".7"/>
+  <path d="m480 476 26-7m-19 13 26-7" stroke="#58759b" stroke-width="3" stroke-linecap="round"/>
+  <path d="m523 487 14-4" stroke="#71e6ad" stroke-width="4" stroke-linecap="round"/>
+  <!-- Hand holding the card -->
+  <path d="M0 383 65 351q19-12 37-30l44-49q12-12 23-8l32 13 32 33q9 10 1 19-7 7-18 1l-25-16-18-4 22 25 44 31q10 9 4 19-6 9-18 4l-40-20 32 25q9 9 2 19-6 7-16 3l-40-17 18 15q8 9 2 17-7 8-19 4l-66-24-57 31L0 475z" fill="url(#skin)" stroke="#a9654b" stroke-width="2"/>
+  <path d="m0 373 49-20 43 83-53 44L0 493z" fill="#2158b9" stroke="#5088e6" stroke-width="3"/>
+  <path d="m0 393 39-21 37 69-39 34" stroke="#76a5f2" stroke-width="2" opacity=".7"/>
+  <!-- Contactless card -->
+  <g transform="rotate(-16 285 347)">
+    <rect x="176" y="279" width="216" height="137" rx="14" fill="#071a3b" opacity=".5" transform="translate(3 7)"/>
+    <rect x="176" y="279" width="216" height="137" rx="14" fill="url(#card)" stroke="#86b7ff" stroke-width="2"/>
+    <path d="M181 384q67-70 205-81M180 398q75-69 209-80M195 412q75-67 194-78" stroke="#88b5ff" stroke-width="2" opacity=".32"/>
+    <text x="194" y="307" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="white">UniTransit</text>
+    <rect x="194" y="325" width="26" height="20" rx="4" fill="#ffd675"/>
+    <path d="M202 325v20m10-20v20m-18-10h26" stroke="#b88837" stroke-width="1"/>
+    <g stroke="#fff" stroke-width="2.5" stroke-linecap="round"><path d="M356 328q8 8 0 16m6-21q13 13 0 26m6-31q18 18 0 36"/></g>
+    <text x="194" y="392" font-family="Arial,sans-serif" font-size="9" font-weight="bold" letter-spacing="2" fill="#d3e4ff">CAMPUS PASS</text>
+  </g>
+  <path d="M111 350q18-20 40-29l31-13q12-4 17 5 5 10-5 18l-23 17-15 19" fill="url(#skin)" stroke="#a9654b" stroke-width="2"/>
+  <path d="M180 313q11-5 15 3l-12 10-8-7z" fill="#efb89a"/>
+  <!-- Tap pulse -->
+  <g stroke="#ffd264" stroke-linecap="round" fill="none" class="tap-pulse">
+    <path d="M391 346q15 6 19 20" stroke-width="3"/>
+    <path d="M399 336q23 9 30 29" stroke-width="3" opacity=".8"/>
+    <path d="M406 326q33 12 42 39" stroke-width="2" opacity=".55"/>
+  </g>
+  <g transform="translate(24 24)">
+    <rect width="134" height="31" rx="15.5" fill="#102641" stroke="#45628b"/>
+    <circle cx="16" cy="15.5" r="4" fill="#ffd264"/>
+    <text x="28" y="20" fill="#d6e5ff" font-family="Arial,sans-serif" font-weight="bold" font-size="10" letter-spacing="1.1">CONTACTLESS</text>
+  </g>
+</g>
+<rect x="3" y="3" width="614" height="534" rx="34" stroke="#385782" stroke-width="2"/>
+<style>
+ .tap-pulse{animation:tap 2.8s ease-in-out infinite;transform-origin:410px 350px}
+ @keyframes tap{0%,100%{opacity:.65}50%{opacity:1}}
+ @media(prefers-reduced-motion:reduce){.tap-pulse{animation:none}}
+</style>
+</svg>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#091426" />
+  <title>UniTransit — Ride Smart On Campus</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header wrap">
+    <a class="brand" href="#top" aria-label="UniTransit home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M8 11v13c0 6 5 10 12 10s12-4 12-10V11h-7v13c0 3-2 4-5 4s-5-1-5-4V11z" fill="currentColor"/><path d="M6 6h20l-4 4H6z" fill="currentColor"/></svg></span><span>Uni<span class="brand-blue">Transit</span></span></a>
+    <a class="nav-link" href="#waitlist">Get early access <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> CAMPUS MOBILITY · EARLY ACCESS</div>
+        <h1 id="hero-title">Ride Smart<br />On <span>Campus.</span></h1>
+        <p class="intro">Your campus ride, simplified. Tap your card, hop on, and get moving with a payment experience built for students.</p>
+        <div class="form-panel" id="waitlist">
+          <h2>Join the Waitlist</h2>
+          <p>Be first in line when UniTransit launches.</p>
+          <form id="signup" novalidate>
+            <label for="email">Email address</label>
+            <div class="input-row"><input id="email" name="email" type="email" autocomplete="email" placeholder="you@university.edu" required aria-describedby="email-error" /><button type="submit">Join waitlist <span aria-hidden="true">→</span></button></div>
+            <p id="email-error" class="error" aria-live="polite"></p>
+          </form>
+          <div id="success" class="success" role="status" tabindex="-1" hidden></div>
+        </div>
+      </div>
+      <div class="hero-art"><img src="campus-ride.svg" alt="Illustration of a student tapping a UniTransit card on a reader beside a campus shuttle" width="620" height="540" /></div>
+    </section>
+    <section class="features wrap" aria-labelledby="features-title">
+      <div class="section-label" id="features-title">BUILT FOR THE DAILY COMMUTE</div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7a8 8 0 0 1 0 10M12 4a13 13 0 0 1 0 16M4 10a4 4 0 0 1 0 4"/></svg></span><h3>Tap &amp; Go</h3><p>Quick contactless payments.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8a15 15 0 0 1 18 0M6 12a10 10 0 0 1 12 0M9 16a5 5 0 0 1 6 0M12 20h.01"/></svg></span><h3>Works Offline</h3><p>Designed for low-connectivity rides.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14M8 18v3m8-3v3M8 15h1m6 0h1M9 6h6"/></svg></span><h3>Campus Transport</h3><p>Made for campus buses and rides.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-4 8-8 10-4-2-8-5-8-10V6zM8 12l3 3 5-6"/></svg></span><h3>Safe &amp; Secure</h3><p>Designed with students in mind.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap">UniTransit <span>·</span> Campus mobility, made simple.</footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
