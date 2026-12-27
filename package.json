@@ -1,0 +1,19 @@
+{
+  "name": "unitransit-waitlist",
+  "version": "1.0.0",
+  "description": "UniTransit campus transport waitlist landing page, Postgres API, Nodemailer confirmations, and admin dashboard.",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node --test",
+    "check": "node --check app.js && node --check config.js && node --check server.js && node --check api/_lib/db.js && node --check api/_lib/mailer.js && node --check api/waitlist.js && node --check api/admin/waitlist.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "nodemailer": "^11.4.1",
+    "pg": "^8.14.1"
+  }
+}

@@ -1,29 +1,61 @@
 # UniTransit
 
-A responsive, dependency-free landing page for the campus transport waitlist.
+A responsive landing page and production waitlist backend for campus transport, built for **Vercel + Supabase (Postgres) + Nodemailer (Gmail)** with a password-protected admin dashboard.
 
-## Run locally
+No `localStorage` is used anywhere — all signups are stored directly in Postgres.
 
-From this directory, run:
+## Features
+
+- **Waitlist Signup API (`POST /api/waitlist`)**: Validates & normalizes emails, stores unique signups in Postgres (`waitlist_signups`), and automatically sends a branded HTML + text acknowledgment email via Nodemailer.
+- **Duplicate Protection**: Re-submitting an existing email returns a friendly confirmation without sending duplicate emails.
+- **Admin Dashboard (`/admin`)**: Password-protected view (`ADMIN_PASSWORD`) to see all waitlist emails, confirmation email status, live search, and one-click CSV export (`GET /api/admin/waitlist?format=csv`).
+
+## 1. Set up Supabase (Database)
+
+1. Create a free project at [supabase.com](https://supabase.com).
+2. In your Supabase project, go to **Connect** (or **Project Settings → Database**) and copy the **Transaction pooler** PostgreSQL URI (port `6543`). Replace `[YOUR-PASSWORD]` with your database password.
+3. *(Optional)* Run `schema.sql` in **Supabase → SQL Editor** — or skip this step because the API automatically creates the `waitlist_signups` table on the first request.
+
+You can view signups either in **Supabase → Table Editor → `waitlist_signups`** or at your live `/admin` page.
+
+## 2. Set up Gmail App Password (Nodemailer)
+
+1. Go to [myaccount.google.com/security](https://myaccount.google.com/security) and enable **2-Step Verification** if it isn't already on.
+2. Search for **App passwords** (or open [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords)).
+3. Create an app password named `UniTransit` and copy the 16-character password.
+
+## 3. Run Locally
 
 ```sh
-python -m http.server 8000
+npm install
+cp .env.example .env
 ```
 
-Open http://localhost:8000. The page also works when opened directly as a file.
-
-## Connect submissions
-
-Set `waitlistEndpoint` in `config.js` to the URL of your existing waitlist service. The browser sends a JSON POST containing `{"email":"student@university.edu"}`. A 2xx response displays the success state. Other responses and network failures display a retry message. For a different origin, the service must allow requests from the website's origin.
-
-With the URL empty, the form validates input and displays a preview notice. No email is stored or submitted. No backend is included. Configure the service to handle storage and any confirmation emails before launch.
-
-## Checks
+Fill in `.env` with your `DATABASE_URL`, `GMAIL_USER`, `GMAIL_APP_PASSWORD`, and `ADMIN_PASSWORD`, then start the local server:
 
 ```sh
-node --check app.js
-node --check config.js
-node --test
+npm run dev
 ```
 
-The illustration is an original SVG and respects reduced-motion preferences. The layout uses system fonts and requires no external assets.
+- Landing page: `http://localhost:3000`
+- Admin dashboard: `http://localhost:3000/admin`
+
+## 4. Deploy Live to Vercel
+
+1. Push this repository to GitHub (`.env` is gitignored so your secrets are never committed).
+2. Import the repository at [vercel.com/new](https://vercel.com/new) (Framework Preset: **Other**, no build command needed).
+3. In Vercel **Project Settings → Environment Variables**, add:
+   - `DATABASE_URL` — your Supabase Transaction Pooler URI
+   - `GMAIL_USER` — your Gmail address
+   - `GMAIL_APP_PASSWORD` — your 16-character Google App Password
+   - `ADMIN_PASSWORD` — a strong secret password for `/admin`
+   - `MAIL_FROM` *(optional)* — e.g. `UniTransit <your-email@gmail.com>`
+4. Deploy (or redeploy after adding env vars).
+5. Visit `https://your-domain.vercel.app` to test a signup, and `https://your-domain.vercel.app/admin` to view and export your waitlist emails.
+
+## Checks & Tests
+
+```sh
+npm run check
+npm test
+```

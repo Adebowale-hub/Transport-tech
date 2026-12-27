@@ -34,9 +34,16 @@
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email: email.value })
       });
-      if (!response.ok) throw new Error("Submission failed");
+      let data = null;
+      if (typeof response.json === "function") {
+        try { data = await response.json(); } catch {}
+      }
+      if (!response.ok) {
+        error.textContent = data?.error || "Couldn’t join the waitlist. Please try again.";
+        return;
+      }
       form.hidden = true;
-      success.textContent = "You’re on the list! Watch your inbox for UniTransit updates.";
+      success.textContent = data?.message || "You’re on the list! Watch your inbox for UniTransit updates.";
       success.hidden = false;
       success.focus();
     } catch {

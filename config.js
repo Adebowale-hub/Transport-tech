@@ -1,3 +1,3 @@
-// Set this to your deployed waitlist endpoint. Leave empty for an honest preview.
-// The endpoint must accept POST JSON { "email": "..." } and return a 2xx status on success.
-window.UNITRANSIT_CONFIG = { waitlistEndpoint: "" };
+// Waitlist API endpoint. Defaults to the built-in serverless route (/api/waitlist).
+// Must accept POST JSON { "email": "..." } and return a 2xx status on success.
+window.UNITRANSIT_CONFIG = { waitlistEndpoint: "/api/waitlist" };
